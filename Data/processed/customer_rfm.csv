@@ -1,0 +1,6 @@
+customer_id,recency,frequency,monetary,r_score,f_score,m_score,rfm_score,segment
+C001,0,3,77000,4,4,4,444,Champions
+C002,24,2,31500,3,3,3,333,Champions
+C003,49,1,8000,1,1,2,112,Low Value
+C004,35,1,6000,2,1,1,211,Low Value
+C005,16,1,4000,4,2,1,421,Loyal Customers
